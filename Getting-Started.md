@@ -1,5 +1,6 @@
 # Getting Started
-* checklist
+
+* checklist WIP
 
 Please make sure you have the appropriate hardware and software required.
 
