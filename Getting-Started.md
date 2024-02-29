@@ -15,7 +15,7 @@ The software section is divided into two parts: the ROS environment and associat
 
 2. To set the hardware interface, please head to the [Firmware](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Firmware) page for further details
 
-3. A basic overview to operate the system can be found at [Visualization and Running Teleoperation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Visualization-and-Running-Teleoperation)
+3. A basic overview to operate the system can be found at [Visualization](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Visualization)
 
 
 ## Hardware
