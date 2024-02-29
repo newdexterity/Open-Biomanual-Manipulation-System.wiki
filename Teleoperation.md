@@ -96,5 +96,7 @@ roslaunch polhemus_glove serial_node_both.launch
 On a terminal on the raspberry pi, running the following will begin latching the latest published data from ROS and publish the joint positions onto the CAN network.
 
 ```
-roslaunch 
+rosrun moa_odrv_ros can_odrive_passover.py 
+or
+roslaunch moa_odrv_ros odrive_can_ros.launch 
 ```
