@@ -1,12 +1,28 @@
 # Teleoperate the OpenBMP
+## Hardware initialization
+
+> [!IMPORTANT]  
+> Before turning on any power, make sure the joints are spun to their respective initialized starting positions
+
+Make sure the robot joints are in their initial position, then power on the main power supply
+
+Switch on the power for individual Odrive boards and confirm they have completed the boot calibration sequence
+
+If failed, turn off power to the Odrive and reset the initial position
+
+Once all six boards have completed calibration, connect the 6V and 12V power to the hand modules
+
+connect the USB connections for the hand modules
+
+### Setup is complete,
+
+## Commands to start visualization and sensory system
 
 A sample of the tele-operation command line interface on the main computer looks like this:
 
 ![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/Software/Screenshot%202023-10-12%2015_46_23.png "OperationScreenShot")
 
 We are using `Terminator` for multi-instance terminal setup and here are the basic packages to visualize the robot
-
-## Commands to start visualization and sensory system
 
 ### Start roscore on the main computer
 ```
