@@ -7,7 +7,7 @@ Please make sure you have the appropriate hardware and software required.
 
 # Where to begin?
 
-* Software
+## Software
 
 The software section is divided into two parts: the ROS environment and associated robot in simulation and the software for hardware interfacing for the various sub-systems.
 
@@ -18,7 +18,7 @@ The software section is divided into two parts: the ROS environment and associat
 3. A basic overview to operate the system can be found at [Visualization and Running Teleoperation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Visualization-and-Running-Teleoperation)
 
 
-* Hardware
+## Hardware
 
 The hardware section includes the electronics and the electro-mechanical systems used. Further details are provided in the
 1. [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page 
