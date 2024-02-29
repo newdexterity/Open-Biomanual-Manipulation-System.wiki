@@ -61,11 +61,12 @@ or alternatively, use the `rosserial` module with a specific port
 rosrun rosserial_python serial_node.py /dev/ttyUSB0
 ```
 
-### Useful command to check connected USB ports
+### Useful command to check connected USB ports and connection with the cp210x chip on the ESP32 dev boards
 
 ```
-dmesg grep | tty*
+dmesg | grep tty
 lsusb
+sudo modprobe cp210x
 ```
 
 
