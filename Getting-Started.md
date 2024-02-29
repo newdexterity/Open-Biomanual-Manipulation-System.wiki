@@ -9,12 +9,15 @@ Please make sure you have the appropriate hardware and software required.
 
 * Software
 
-The software section is devised into two parts, the ROS environment and associated robot in simulation; and the software for hardware interfacing for the various sub-systems.
+The software section is divided into two parts: the ROS environment and associated robot in simulation and the software for hardware interfacing for the various sub-systems.
 
-To setup the ROS simulation envrionment, please head to the [Installation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Installation) page for further details
-To setup the hardware interface, please head to the [Firmware](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Firmware) page for futher details
+1. To setup the ROS simulation environment, please head to the [Installation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Installation) page for further details.
+
+2. To set the hardware interface, please head to the [Firmware](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Firmware) page for further details
+
+3. A basic overview to operate the system can be found at [Visualization and Running Teleoperation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Visualization-and-Running-Teleoperation)
 
 
 * Hardware
 
-The hardware section includes the electronics and the electro-mechanical systems used. Further details are provided in the Electronics page and Assembly Guide.
+The hardware section includes the electronics and the electro-mechanical systems used. Further details are provided in the [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page and [Assembly Guide](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Assembly-Guide).
