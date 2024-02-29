@@ -1,5 +1,17 @@
 # Captoglove and Docker for Bluetooth communication
 
+WIP
+
+
+
+
+
+
+
+
+
+
+
 1. Load urdf and open RVIZ: roslaunch moa_description view_arm.launch
 2. load driver: roslaunch moa_bringup moa_bringup.launch
 3. Right arm tracking: roslaunch moa_servoing moa_right_track_pose.launch
