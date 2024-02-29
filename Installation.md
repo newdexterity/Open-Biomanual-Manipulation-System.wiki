@@ -49,6 +49,7 @@ Please read [What are PPAs and how do I use them?](https://askubuntu.com/questio
 
 ## Install the package
 > This assumes ROS Melodic is fully installed and the user has gone through the basic tutorials on ROS.
+
 In an open terminal, run the following:
 
 ```
