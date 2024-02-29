@@ -1,14 +1,8 @@
-# Running the simulation
+# Visualization
 
-A sample of the full-operation command line interface looks like this:
+## Running the simulation
 
-![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/Software/Screenshot%202023-10-12%2015_46_23.png "OperationScreenShot")
-
-We are using `Terminator` for multi-instance terminal setup and here are the basic packages to visualize the robot
-
-## Visualization
-
-Make sure you are on the main computer. For simulation and visualization, you don't need to connect the robot or the ethernet for the raspberry pi.
+Make sure you are on the main computer and have completed the [Installation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Installation) page. You don't need to connect the robot or the ethernet for the raspberry pi for simulation and visualisation.
 
 ### From the main computer:
 #### Start roscore
