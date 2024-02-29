@@ -16,6 +16,17 @@ connect the USB connections for the hand modules
 
 ### Setup is complete,
 
+## Wearing the sensors
+
+> [!NOTE]  
+> Please make sure the Polhemus and Captoglove sensors are properly configured.
+
+
+
+
+WIP
+
+
 ## Commands to start visualization and sensory system
 
 A sample of the tele-operation command line interface on the main computer looks like this:
