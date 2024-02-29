@@ -79,12 +79,22 @@ roslaunch captoglove_ros_wrapper captoglove_ros_wrapper.launch
 > Real robot will start to move past this point.
 
 ### Start serial connections
-
-> This will transmit and move the hand modules, make sure the glove and sensors are in a relaxed state before proceeding
-
+> [!WARNING]  
+> This will transmit and move the hand modules, make sure the glove and sensors are in a relaxed state before proceeding.
 ```
 roslaunch polhemus_glove serial_node_both.launch
 ```
 > Should the serial connection become unreliable, consider having 2 scripts running the nodes separately for fast restart
 
-###
+### Start Odrive connections
+> [!WARNING]  
+> This will begin data transmission and move the robot arm to the state shown in rViz
+
+> [!NOTE]  
+> This requires terminal access to the Raspberry Pi. Could also ssh in.
+
+On a terminal on the raspberry pi, running the following will begin latching the latest published data from ROS and publish the joint positions onto the CAN network.
+
+```
+roslaunch 
+```
