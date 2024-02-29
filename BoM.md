@@ -13,13 +13,15 @@ Overall, here are some of the costs associated with the OpenBMP:
 >         $1920
 >    ### Single unit of robotic wrist module
 >         $1230
->    ### Intel NUC7 (NUC7i7BNK)
->         $400
->    ### RaspberryPi4
->         $75
 >    ### Power Supplies (6V, 12V, 24V converters)
 >         $400
 >    ### Stand
 >         $910
+>    ### Intel NUC7 (NUC7i7BNK)
+>         $400
+>    ### RaspberryPi4
+>         $75
+>    ### Router
+>         $20
 
 WIP
