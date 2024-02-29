@@ -44,4 +44,30 @@ Run `rostopic list` or `rostopic echo \TEST_TOPIC_PUBLISHER` from the raspberry 
 
 For further information, please check [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
 
+# Arm module connection
+
+Please make sure you have followed the [ArmModuleFirmware](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/ArmModuleFirmware) page and configured the arms correctly.
+
+The arms are controlled by ESP32 dev modules, which can be connected to ROS on the main computer via USB with an optional WIFI connection currently unsupported.
+
+To begin serial communication for both arms, use the following roslaunch command
+
+```
+roslaunch polhemus_glove serial_node_both.launch
+```
+
+or alternatively, use the `rosserial` module with a specific port
+```
+rosrun rosserial_python serial_node.py /dev/ttyUSB0
+```
+
+### Useful command to check connected USB ports
+
+```
+dmesg grep | tty*
+lsusb
+```
+
+
+
 WIP
