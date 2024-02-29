@@ -23,9 +23,45 @@ the line:
 Update oscillator frequency according to your hat, same with the interrupt pin
 
 
-Connect the Ethernet cables for the RPI and the main computer to the router. The router should automatically allocate the IP for each device accordingly.
-> Please make sure the router IP is also in the same domain of 192.168.1.xxx, ideally 192.168.1.1 should be the router's IP
+### Reduce CANBUS queue length
+Once the can0 connection is setup via SPI, reboot and use the following to check the status of the connection:
+```
+ip -det link show can0
+ip -details -statistics link show can0
+```
+we need to reduce the tx queue length to make sure the most recent data is being broadcasted onto the CAN network from ROS
+First, we need to shut down can0
+```
+sudo ip link set can0 down
+```
 
-Run `rostopic list` or `rostopic echo \TEST_TOPIC_PUBLISHER` to check if the ROS network has successfully connected.
+Then we can edit the interface's properties
+
+```
+sudo ip link set can0 up type can bitrate 1000000
+sudo ip link set can0 txqueuelen 1000
+sudo ip link set can0 txqueuelen 1
+```
+
+To make the change effective, restart the systemd-networkd
+```
+sudo systemctl enable systemd-networkd
+sudo systemctl start systemd-networkd
+sudo systemctl restart systemd-networkd
+```
+Now running `ip -details -statistics link show can0`, we should see the `txqueuelen` reduced to 1
+
+### Canbus debug code
+Here are some useful commands to monitor your CANBUS 
+```
+dmesg | grep -i spi
+dmesg | grep -i can
+rosrun socketcan_interface socketcan_dump can0
+canbusload can0@1000000
+python3 -m can.viewer -c "can0" -i "socketcan"
+candump can0 -xct z -n 10
+```
+
+## RPI is now ready for relaying data to CANBUS
 
 WIP
