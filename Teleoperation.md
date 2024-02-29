@@ -6,9 +6,9 @@ A sample of the tele-operation command line interface on the main computer looks
 
 We are using `Terminator` for multi-instance terminal setup and here are the basic packages to visualize the robot
 
-## Commands
+## Commands to start visualization and sensory system
 
-### start roscore on the main computer
+### Start roscore on the main computer
 ```
 roscore
 ```
@@ -24,14 +24,67 @@ roslaunch moa_servoing moa_left_track_pose.launch
 roslaunch moa_servoing moa_right_track_pose.launch 
 ```
 
-### start Polhemus
+### Start Polhemus
 ```
 roslaunch polhemus_ros_driver start.launch
 ```
-### start serial connections
+### Start Captoglove
+```
+cd CaptoGloveDocker
+./start melodic_11
+```
+
+there should be the following text:
+```
+non-network local connections being added to access control list
+Using 'aroa' as username, with UID=1000 and GUID=1000
+Mounting host folder '/home/aroa/CaptoGloveDocker/Melodic_11_Projects/' to '/home/aroa/' in the container
+Using 'docker' to run container
+ * Starting system message bus dbus   [ OK ] 
+ * Stopping Bluetooth                 [ OK ] 
+ * Starting Bluetooth                 [ OK ]
+```
+> Instead of `aroa` it should be your computer's username
+
+once the docker has loaded, run:
+```
+bluetoothctl
+scan on
+```
+Make sure to hold down the button on captoglove until white light appears (about 7 seconds). This puts the captoglove into pairing mode.
+
+Wait for the captoglove and it's MAC address to be found on screen then:
+
+```
+scan off
+connect MAC_ADDR_OF_YOUR_CAPTOGLOVE
+pair
+exit
+```
+
+The Captoglove should be paired and connected to Bluetooth dbus on the main computer.
+
+To begin transferring glove finger data to ROS, run:
+
+```
+roslaunch captoglove_ros_wrapper captoglove_ros_wrapper.launch
+```
+
+### Main computer sensory system started
+> This should connect all the sensors to allow operation of the virtual robot.
+
+
+## Commands to start robot connection
+> [!CAUTION]
+> Real robot will start to move past this point.
+
+### Start serial connections
+
+> This will transmit and move the hand modules, make sure the glove and sensors are in a relaxed state before proceeding
+
 ```
 roslaunch polhemus_glove serial_node_both.launch
 ```
+> Should the serial connection become unreliable, consider having 2 scripts running the nodes separately for fast restart
 
-###
 ###
