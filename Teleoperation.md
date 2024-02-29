@@ -100,3 +100,10 @@ rosrun moa_odrv_ros can_odrive_passover.py
 or
 roslaunch moa_odrv_ros odrive_can_ros.launch 
 ```
+
+> [!TIP]
+> To stop teleoperating, use ctrl+c to kill the transfer on the raspberry pi
+
+> [!TIP]
+> To stop hand moving, use ctrl+c to stop the serial nodes on the main computer
+
