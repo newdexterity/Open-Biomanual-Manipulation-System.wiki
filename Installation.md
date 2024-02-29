@@ -61,7 +61,7 @@ This will compile the packages and make them available in the ROS environment. O
 > Alternatively, add the command into .bashrc and save. Remember to close all terminals after this modification
 > If there are dependency errors, please install any required packages
 
-## setup .bashrc for multimachine
+## Setup .bashrc for multimachine
 
 Once `catkin_make` has been completed, please close all opened terminals and navigate to your root folder
 
@@ -82,5 +82,10 @@ source  ~/moah_ws/devel/setup.bash
 
 For more information on ROS over multiple machines [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
 
+## Running the simulation
+
+A sample of the full-operation command line interface looks like this:
+
+![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/Software/Screenshot%202023-10-12%2015_46_23.png "OperationScreenShot")
 
 WIP
