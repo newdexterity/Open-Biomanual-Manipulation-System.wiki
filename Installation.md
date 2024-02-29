@@ -83,10 +83,11 @@ source  ~/moah_ws/devel/setup.bash
 For more information on ROS over multiple machines [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
 
 ## You have installed the packages required for simulating the OpenBMP
+
 * You can run the simulated robot with the installed URDF and robot model
 * This allows you to control the forearm modules directly from the main computer via USB, Please check [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page for more details
 * Further details on package and launch file functions are WIP
 * The basic interfaces for various sensor systems are installed. For running the Bluetooth interface with Captoglove, please follow the [Captoglove Docker](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/CaptoGlove) page
 * For interfacing with the real robot, please follow the [Network](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Network) and [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page
 
-
+The next step is to set up the Network and Raspberry Pi for CAN bus communication.
