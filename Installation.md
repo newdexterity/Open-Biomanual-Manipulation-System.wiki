@@ -91,4 +91,4 @@ For more information on ROS over multiple machines [Running ROS across multiple 
 * The basic interfaces for various sensor systems are installed. For running the Bluetooth interface with Captoglove, please follow the [Captoglove Docker](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/CaptoGlove) page
 * For interfacing with the real robot, please follow the [Network](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Network) and [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page
 
-The next step is to set up the Network and Raspberry Pi for CAN bus communication.
+The next step is to set up the [Network](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Network) and [Raspberry Pi](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/InstallingRaspberryPi) for CAN bus communication.
