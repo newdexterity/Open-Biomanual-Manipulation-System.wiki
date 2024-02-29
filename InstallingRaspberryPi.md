@@ -70,4 +70,6 @@ candump can0 -xct z -n 10
 
 
 # Setup tools for ODrive
+copy content of catkin_ws/src into rpi
+
 WIP
