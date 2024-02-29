@@ -24,4 +24,4 @@ Overall, here are some of the costs associated with the OpenBMP:
 >    ### Router
 >         $20
 
-WIP
+All modules can be broken down or operated at reduced capacities.
