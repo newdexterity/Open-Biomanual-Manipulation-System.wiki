@@ -82,10 +82,5 @@ source  ~/moah_ws/devel/setup.bash
 
 For more information on ROS over multiple machines [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
 
-## Running the simulation
+## You have installed the packages required for simulating the OpenBMP
 
-A sample of the full-operation command line interface looks like this:
-
-![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/Software/Screenshot%202023-10-12%2015_46_23.png "OperationScreenShot")
-
-WIP
