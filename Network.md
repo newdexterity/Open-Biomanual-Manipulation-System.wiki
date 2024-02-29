@@ -2,7 +2,11 @@
 
 ![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/openbmp_network_1.png "Network Setup")
 
-# Raspberry Pi and Odrive setup
+# Main computer setup
+Please make sure you have followed the [Installation](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Installation) page on `Setup .bashrc for multimachine`, connected ethernet to the router, and have `roscore` running on the main computer.
+
+
+# Raspberry Pi setup
 
 Here we use the Raspberry Pi as a node/interface between the SPI-linked CANBUS via the MCP2515 hat with ROS over ethernet. Other types of connections for converting ROS messages to CANBUS interfaces can also be used instead.
 
