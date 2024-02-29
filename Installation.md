@@ -83,4 +83,7 @@ source  ~/moah_ws/devel/setup.bash
 For more information on ROS over multiple machines [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
 
 ## You have installed the packages required for simulating the OpenBMP
+* You can run the simulated robot with the installed URDF and robot model
+* The basic interfaces for various sensor systems is installed. For running Bluetooth interface with Captoglove please follow the Captoglove Docker page
+* This allows you to control the forearm modules directly from the main computer via USB
 
