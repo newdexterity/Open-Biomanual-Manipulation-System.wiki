@@ -39,13 +39,13 @@ sudo apt-get install git
 Please read [What are PPAs and how do I use them?](https://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them) if you are unfamiliar with them.
 
 ### Alternatively, download the repository
-goto https://github.com/newdexterity/Open-Biomanual-Manipulation-System
-download the repository as a zip
-unzip the file
-navigate to the `moah_src` folder under `Open-Biomanual-Manipulation-System/Software/moah_src`
-make a new folder called `moah_ws` under root
-copy the `moah_src` folder into `moah_ws`
-rename the `moah_src` folder as `src`
+1. goto https://github.com/newdexterity/Open-Biomanual-Manipulation-System
+2. download the repository as a zip
+3. unzip the file
+4. make a new folder called `moah_ws` under root
+5. navigate to the `moah_src` folder under `Open-Biomanual-Manipulation-System/Software/moah_src`
+6. copy the `moah_src` folder into `moah_ws`
+7. rename the `moah_src` folder as `src`
 
 ## Install the package
 > This assumes ROS Melodic is fully installed and the user has gone through the basic tutorials on ROS
