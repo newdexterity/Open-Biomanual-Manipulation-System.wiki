@@ -15,7 +15,7 @@ export ROS_IP=192.168.1.102
 source /opt/ros/noetic/setup.bash
 source ~/catkin_ws/devel/setup.bash
 ```
-edit the files `/boot/config.txt', `syscfg.txt`, and `usercfg.txt` to enable spi for raspberry pi boards
+edit the files `/boot/config.txt`, `syscfg.txt`, and `usercfg.txt` to enable spi for raspberry pi boards
 
 the line:
 dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
