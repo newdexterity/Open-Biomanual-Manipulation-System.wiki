@@ -8,18 +8,73 @@ Before reading this page, please make sure :
 
 * https://wiki.ros.org/melodic/Installation/Ubuntu
 
-* NOTE: we have not tested the code in later versions of ROS (noetic, ROS2 etc.)
+* NOTE: we have not tested the code in later versions of ROS (noetic, ROS2, etc.)
 
 # Main ROS simulation and control environment
-> On the main computer (in our case, the NUC) copy the folder into your moah_ws (or catkin_ws)
+## Download the source code and packages
+> On the main computer (in our case, the NUC) copy the `moah_src` folder into your moah_ws (or catkin_ws) and rename it as `src`
+
+CLI using git
+```
+mkdir moah_ws
+cd moah_ws/
+git clone --depth 1 --no-checkout https://github.com/newdexterity/Open-Biomanual-Manipulation-System/
+cd Open-Biomanual-Manipulation-System
+git sparse-checkout set Software/moah_src/
+git checkout
+cd Software
+mv ~/moah_ws/Open-Biomanual-Manipulation-System/Software/moah_src ~/moah_ws/src
+cd ~/moah_ws
+sudo rm -rf Open-Biomanual-Manipulation-System
+```
+in case your git version is too old to support sparse-checkout
+
+> Use the [PPA](https://launchpad.net/%7Egit-core/+archive/ubuntu/ppa) from the maintainers of git on Ubuntu:
 
 ```
-~$ git clone --depth 1 --no-checkout INSERT_REPO_REMOTE_URL
-        //root folder of the same name is created
-~$ cd INSERT_ROOT_FOLDER_NAME/
-~$ git sparse-checkout set INSERT_DESIRED_SUBDIRECTORY_RELATIVE-PATH
-        /* the relative path is the path relative to the current -
-          - working directory, which should be the cloned root folder above */
-~$ git checkout
+sudo apt-add-repository ppa:git-core/ppa
+sudo apt-get update
+sudo apt-get install git
 ```
+Please read [What are PPAs and how do I use them?](https://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them) if you are unfamiliar with them.
+
+### Alternatively, download the repository
+goto https://github.com/newdexterity/Open-Biomanual-Manipulation-System
+download the repository as a zip
+unzip the file
+navigate to the `moah_src` folder under `Open-Biomanual-Manipulation-System/Software/moah_src`
+make a new folder called `moah_ws` under root
+copy the `moah_src` folder into `moah_ws`
+rename the `moah_src` folder as `src`
+
+## Install the package
+> This assumes ROS Melodic is fully installed and the user has gone through the basic tutorials on ROS
+in an open terminal, run the following:
+```
+cd ~/moah_ws
+catkin_make
+```
+This will compile the packages and make them available in the ROS environment. Once the files are compiled, remember to `source devel/setup.bash`
+> Alternatively, add the command into .bashrc and save. remember to close all terminals after this modification
+> If there are dependency errors, please install any required packages
+
+## setup .bashrc for multimachine
+Once `catkin_make` has been completed, please close all opened terminals and navigate to your root folder
+⋅⋅* This is usually the home folder in the Ubuntu navigation
+>Make sure to have `Show Hidden Files` ticked in your Files window. This is the icon on the top right with three lines.
+find `.bashrc` and open it with a text editor. Scroll to the bottom and make sure to have the following lines:
+
+```
+source /opt/ros/melodic/setup.bash
+export ROS_MASTER_URI=http://192.168.1.100:11311/
+export ROS_IP=192.168.1.100
+
+#source  ~/catkin_ws/devel/setup.bash
+source  ~/moah_ws/devel/setup.bash
+```
+> Remember to use the `#` sign to comment out other workspaces, such as the `catkin_ws` used in the ROS tutorials
+
+
+
+For more information on ROS over multiple machines [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
 WIP
