@@ -39,28 +39,34 @@ sudo apt-get install git
 Please read [What are PPAs and how do I use them?](https://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them) if you are unfamiliar with them.
 
 ### Alternatively, download the repository
-1. goto https://github.com/newdexterity/Open-Biomanual-Manipulation-System
-2. download the repository as a zip
-3. unzip the file
-4. make a new folder called `moah_ws` under root
-5. navigate to the `moah_src` folder under `Open-Biomanual-Manipulation-System/Software/moah_src`
-6. copy the `moah_src` folder into `moah_ws`
-7. rename the `moah_src` folder as `src`
+1. Goto https://github.com/newdexterity/Open-Biomanual-Manipulation-System
+2. Download the repository as a zip
+3. Unzip the file
+4. Make a new folder called `moah_ws` under root
+5. Navigate to the `moah_src` folder under `Open-Biomanual-Manipulation-System/Software/moah_src`
+6. Copy the `moah_src` folder into `moah_ws`
+7. Rename the `moah_src` folder as `src`
 
 ## Install the package
-> This assumes ROS Melodic is fully installed and the user has gone through the basic tutorials on ROS
-in an open terminal, run the following:
+> This assumes ROS Melodic is fully installed and the user has gone through the basic tutorials on ROS.
+In an open terminal, run the following:
+
 ```
 cd ~/moah_ws
 catkin_make
 ```
+
 This will compile the packages and make them available in the ROS environment. Once the files are compiled, remember to `source devel/setup.bash`
-> Alternatively, add the command into .bashrc and save. remember to close all terminals after this modification
+
+> Alternatively, add the command into .bashrc and save. Remember to close all terminals after this modification
 > If there are dependency errors, please install any required packages
 
 ## setup .bashrc for multimachine
+
 Once `catkin_make` has been completed, please close all opened terminals and navigate to your root folder
+
 ⋅⋅* This is usually the home folder in the Ubuntu navigation
+
 >Make sure to have `Show Hidden Files` ticked in your Files window. This is the icon on the top right with three lines.
 find `.bashrc` and open it with a text editor. Scroll to the bottom and make sure to have the following lines:
 
@@ -74,7 +80,7 @@ source  ~/moah_ws/devel/setup.bash
 ```
 > Remember to use the `#` sign to comment out other workspaces, such as the `catkin_ws` used in the ROS tutorials
 
-
-
 For more information on ROS over multiple machines [Running ROS across multiple machines](https://wiki.ros.org/ROS/Tutorials/MultipleMachines)
+
+
 WIP
