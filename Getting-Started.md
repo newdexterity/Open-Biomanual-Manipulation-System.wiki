@@ -20,4 +20,7 @@ The software section is divided into two parts: the ROS environment and associat
 
 * Hardware
 
-The hardware section includes the electronics and the electro-mechanical systems used. Further details are provided in the [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page and [Assembly Guide](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Assembly-Guide).
+The hardware section includes the electronics and the electro-mechanical systems used. Further details are provided in the
+1. [Electronics](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Electronics) page 
+2. [Assembly Guide](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/Assembly-Guide) page
+3. [Hardware Costs](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/wiki/BoM)
