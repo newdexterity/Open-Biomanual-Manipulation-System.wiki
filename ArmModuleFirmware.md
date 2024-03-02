@@ -8,6 +8,8 @@ The device is designed to fit different low-level communication protocols for va
 
 ESP32 dev boards were selected based on cost, available I/O, and potential wireless communication interfaces. Although the CP210x USB to UART chip has been known to cause driver and power issues, we settled on the dev board due to it's profile, availability, and price.
 
+Driver link: `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers`
+
 Additionally, the ESP dev boards from Espressif systems can be programmed using different firmware and programming languages. 
 The most common being Arduino and Espressif IDF (IoT Development Framework). You can also program these chips with Micropython, Javascript, or even LUA.
 
@@ -16,6 +18,12 @@ We have provided the Arduino code for the ESP32 dev board for control the modula
 
 ## Prerequisites: Arduino IDE Installed
 There are plenty of tutorials on how to set up Arduino for programming ESP32.
+For Arduino IDE 2 follow the instructions here: 
+
+```
+https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/
+```
+For Legacy Arduino IDE:
 First, you need to identify what Arduino version you are on, we recommend the legacy version 1.8.19
 
 ### Download the Arduino IDE
@@ -97,11 +105,39 @@ Once the Ardunio IDE is installed, Arduino should be available in the Applicatio
 ```
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json, http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ```
-`https://dl.espressif.com/dl/package_esp32_index.json` is a backup link from espressif but it's best to use the github link.
+
+`https://dl.espressif.com/dl/package_esp32_index.json` is a backup link from espressif but it's best to just use the github link.
+
 See the image below. Then, click the “OK” button.
 
 ![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/arduino-esp32.jpg "Arduino preference settings")
 
+3. Open the Boards Manager. Go to Tools > Board >Boards Manager…
+
+4. Search for ESP32 and install the “ESP32 by Espressif Systems“:
+
+This will take some time to install.
+
+5. Then, go to Tools > Board and check that you have ESP32 boards available.
+
+## Installing Libraries
+
+You will need the following libraries to compile the Arduino code provided correctly
+```
+Dynamixel2Arduino by HongHyun Kim v0.6.3
+ESP32Servo by Kevin Harrington v7.0.1
+??? EspSoftwareSerial by Dirk Kaar v0.11.0
+```
+
+May have to change &HardwareSerial to &SoftwareSerial in the Dynamixel2Arduino source code if pin address clashes
+
+https://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
+
+
+## Compile the code
+You can find the code at
+> https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main/Software/Arduino_ESP32
+put the .ino files into their respective folders under your Arduino sketchbook folder for easy access.
 
 
 WIP
