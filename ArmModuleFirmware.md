@@ -23,8 +23,84 @@ Goto:
 ```
 https://www.arduino.cc/en/Main/Software
 ```
+
 Scroll down until you find the Legacy IDE (1.8.x) section
+
 ![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/arduino-ide.jpg "Arduino IDE Legacy")
+
+Select your operating system and download the software. We used the main computer, the NUC, so we installed the Linux 64-bit version. 
+
+Extract and install `arduino-1.8.19-linux64.tar.xz`
+
+#### Alternatively, you can install Arduino IDE using scripts
+
+1. Make sure your Ubuntu system packages are up-to-date:
+```
+$ sudo apt update
+$ sudo apt upgrade
+```
+2. Download Arduino IDE and extract
+The following commands download the Arduino IDE version 1.8.19 tar.xz file to a temporary directory named 'arduino':
+```
+$ mkdir arduino
+$ cd arduino/
+$ wget https://downloads.arduino.cc/arduino-1.8.19-linux64.tar.xz
+```
+
+3. Extract and install the tar.xz file
+
+You should be in the temporary directory named `arduino` with the tar.xz file in it
+
+```
+$ tar -xvf ./arduino-1.8.15-linux64.tar.xz
+```
+
+To install, run the installed script
+```
+$ cd arduino-1.8.15/
+$ sudo ./install.sh
+```
+By default, Arduino is installed to `/usr/local/bin/arduino`.
+
+### Make sure the system user is added to dialout group (Linux)
+
+To avoid potential problems when using Arduino IDE, add your system user to the dialout group.
+
+Most commonly the error happens when you attempt to upload a sketch and got the following error:
+"Error opening serial port ..." 
+
+If you get this error, you need to set serial port permissions.
+```
+$ ls -l /dev/ttyACM*
+```
+This should show something like: `crw-rw---- 1 root dialout 188, 0 5 apr 23.01 ttyACM0`
+
+The data we need is "dialout" (it is the group owner of the file).
+
+Now just add the system user to the group:
+```
+$ sudo usermod -a -G dialout <username>
+```
+where <username> is your Linux user name. You will need to log out and in again for this to take effect.
+
+In my case it is:
+```
+$ sudo usermod -a -G dialout aroa
+```
+
+## Installing ESP32 for Arduino
+Once the Ardunio IDE is installed, Arduino should be available in the Application list - if not, it can be launched from the command line by running `arduino`
+
+1. Open the IDE and go to File->Preferences
+
+2. Enter the following into the “Additional Board Manager URLs” field. This will add support for ESP32 and ESP8266 boards as well. (we had a few extras)
+```
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json, http://arduino.esp8266.com/stable/package_esp8266com_index.json
+```
+`https://dl.espressif.com/dl/package_esp32_index.json` is a backup link from espressif but it's best to use the github link.
+See the image below. Then, click the “OK” button.
+
+![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/arduino-esp32.jpg "Arduino preference settings")
 
 
 
