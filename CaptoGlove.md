@@ -1,5 +1,14 @@
 # Captoglove and Docker for Bluetooth communication
+The Captoglove is a Bluetooth wireless sensorized glove with flex sensors measuring the amount of bend in each finger. However, there isn't much support available for the product in linux so a workaround is required to directly stream/connect the glove to linux.
 
+Alternatively you can connect the captoglove to windows using the SDK and then patch the data through ROS.
+
+## Setting up Docker
+Docker is an open platform for developing, shipping, and running applications. Here we use it as a virtual machine to test, install, and deploy the drivers for captoglove.
+The code is forked and adapted from [larics](https://github.com/larics/CaptoGloveAPI) and depended on protobuf and Qt to compile.
+
+https://docs.docker.com/desktop/install/linux-install/
+https://docs.docker.com/engine/install/ubuntu/
 WIP
 
 
