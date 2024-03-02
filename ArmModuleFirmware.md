@@ -24,6 +24,7 @@ Goto:
 https://www.arduino.cc/en/Main/Software
 ```
 Scroll down until you find the Legacy IDE (1.8.x) section
+![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/arduino-ide.jpg "Arduino IDE Legacy")
 
 
 
