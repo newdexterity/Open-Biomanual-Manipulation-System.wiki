@@ -23,15 +23,14 @@ For Arduino IDE 2 follow the instructions here:
 ```
 https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/
 ```
-For Legacy Arduino IDE:
-First, you need to identify what Arduino version you are on, we recommend the legacy version 1.8.19
 
-### Download the Arduino IDE
+For Legacy Arduino IDE we recommend 1.8.19:
+
+### Quick Rundown on installing Arduino IDE 1.8.19
 Goto:
 ```
 https://www.arduino.cc/en/Main/Software
 ```
-
 Scroll down until you find the Legacy IDE (1.8.x) section
 
 ![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/arduino-ide.jpg "Arduino IDE Legacy")
