@@ -116,6 +116,8 @@ See the image below. Then, click the “OK” button.
 
 4. Search for ESP32 and install the “ESP32 by Espressif Systems“:
 
+![alt text](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/esp_board_lib.jpg "Arduino esp board setting")
+
 This will take some time to install.
 
 5. Then, go to Tools > Board and check that you have ESP32 boards available.
