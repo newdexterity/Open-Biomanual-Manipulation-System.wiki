@@ -55,6 +55,12 @@ sudo systemctl restart systemd-networkd
 ```
 Now running `ip -details -statistics link show can0`, we should see the `txqueuelen` reduced to 1
 
+#### txqueuelen overflow
+
+This can happen if txqueuelen is not 1 and system has been left on for a while...
+
+[![Watch the video](https://img.youtube.com/vi/m0iRE1hBpVw/maxresdefault.jpg)](https://youtube.com/shorts/m0iRE1hBpVw)
+
 ### Canbus debug code
 Here are some useful commands to monitor your CANBUS 
 ```
