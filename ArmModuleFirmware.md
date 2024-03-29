@@ -130,7 +130,7 @@ ESP32Servo by Kevin Harrington v7.0.1
 ??? EspSoftwareSerial by Dirk Kaar v0.11.0
 ```
 
-May have to change &HardwareSerial to &SoftwareSerial in the Dynamixel2Arduino source code if pin address clashes
+May have to change &HardwareSerial to &SoftwareSerial in the Dynamixel2Arduino source code if the pin address clashes
 
 https://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
 
