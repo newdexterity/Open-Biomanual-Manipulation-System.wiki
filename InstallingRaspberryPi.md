@@ -59,7 +59,7 @@ Now running `ip -details -statistics link show can0`, we should see the `txqueue
 
 This can happen if txqueuelen is not 1 and system has been left on for a while...
 
-[![Watch the video](https://i9.ytimg.com/vi/m0iRE1hBpVw/mqdefault.jpg)](https://youtube.com/shorts/m0iRE1hBpVw)
+[![Watch the video](https://i9.ytimg.com/vi/m0iRE1hBpVw/mqdefault.jpg?sqp=CLynmLAG-oaymwEoCMACELQB8quKqQMcGADwAQH4AYgHgAKAD4oCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLAKr2jv3YZ65YO1URA0EHc2BOWXSA)](https://youtube.com/shorts/m0iRE1hBpVw)
 
 ### Canbus debug code
 Here are some useful commands to monitor your CANBUS 
