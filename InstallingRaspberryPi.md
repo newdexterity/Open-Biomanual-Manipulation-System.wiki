@@ -79,3 +79,9 @@ candump can0 -xct z -n 10
 copy content of catkin_ws/src into rpi
 
 WIP
+
+
+
+# Common tools to install
+
+sudo apt install git
