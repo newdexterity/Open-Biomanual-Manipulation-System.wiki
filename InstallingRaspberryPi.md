@@ -6,7 +6,7 @@ The ODrive v3.6 units are daisy chained to the CAN network via the MCP2515 Stand
 > [!IMPORTANT]  
 > Things you will need: 1. CAN Bus Hat for Raspberry Pi 2. Raspberry Pi 4, 4GB or above 3. Ethernet cable 4. Router
 
-> [!TODO]
+> [!TIP]
 > upload the schematics for the custom MCP2515 CAN hat used
 
 ## Setup Ubuntu for RPI
