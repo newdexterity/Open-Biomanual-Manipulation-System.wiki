@@ -4,10 +4,10 @@ The OpenBMP utilizes a ROS node on a raspberry pi 4B for converting and relaying
 The ODrive v3.6 units are daisy chained to the CAN network via the MCP2515 Stand-Alone CAN Controller with SPI Interface. This system is responsible for controlling the 8 DoF upper arms of the robot, from shoulder folding to elbow bending.
 
 > [!IMPORTANT]  
-> Things you will need
+> Things you will need: 1. CAN Bus Hat for Raspberry Pi 2. Raspberry Pi 4, 4GB or above 3. Ethernet cable 4. Router
 
-> [!IMPORTANT]  
-> 1. CAN Bus Hat for Raspberry Pi 2. Raspberry Pi 4, 4GB or above 3. Ethernet cable 4. Router
+> [!ToDo]
+> upload the schematics for the custom MCP2515 CAN hat used
 
 ## Setup Ubuntu for RPI
 
