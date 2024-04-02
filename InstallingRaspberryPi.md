@@ -7,22 +7,24 @@ The ODrive v3.6 units are daisy chained to the CAN network via the MCP2515 Stand
 > Things you will need: 1. CAN Bus Hat for Raspberry Pi 2. Raspberry Pi 4, 4GB or above 3. Ethernet cable 4. Router
 
 > [!TIP]
-> upload the schematics for the custom MCP2515 CAN hat used
+> TODO: upload the schematics for the custom MCP2515 CAN hat used
 
 ## Setup Ubuntu for RPI
 
 To begin, install Ubuntu Desktop (22.04) or Ubuntu Server for arm64
-We used Ubuntu 22.04.4 LTS desktop version
+We used **Ubuntu 22.04.4 LTS Desktop** version
 
 > [!Note]
 > The server version can be used to configure a more lightweight and headless setup.
 
 [Ubuntu for RPI download page](https://ubuntu.com/download/raspberry-pi)
-WIP
 
-Attach the hat. Alternatives include [Waveshare RS485 CAN HAT](https://www.waveshare.com/wiki/RS485_CAN_HAT)
+Once Ubuntu has been installed, attach the hat.
+Alternative hat [Waveshare RS485 CAN HAT](https://www.waveshare.com/wiki/RS485_CAN_HAT)
 
-edit `.bashrc` to include:
+## Setup System Environments
+
+1. Edit `.bashrc` to include:
 ```
 export ROS_MASTER_URI=http://192.168.1.100:11311/
 export ROS_IP=192.168.1.102
@@ -30,12 +32,16 @@ export ROS_IP=192.168.1.102
 source /opt/ros/noetic/setup.bash
 source ~/catkin_ws/devel/setup.bash
 ```
-edit the files `/boot/config.txt`, `syscfg.txt`, and `usercfg.txt` to enable spi for raspberry pi boards
 
+2. Edit the files `/boot/config.txt`, `syscfg.txt`, and `usercfg.txt` to enable SPI for Raspberry Pi boards
+Sample files are available at [Open-Biomanual-Manipulation-System](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main)
+/Software/
 
 the line:
 > dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
-Update oscillator frequency according to your hat, same with the interrupt pin
+
+> [!IMPORTANT]
+> Update oscillator frequency according to your hat, same with the interrupt pin
 
 
 ### Reduce CANBUS queue length
