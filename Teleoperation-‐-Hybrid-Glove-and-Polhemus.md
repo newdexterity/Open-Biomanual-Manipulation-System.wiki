@@ -122,6 +122,8 @@ roslaunch polhemus_glove serial_node_both.launch
 > This requires terminal access to the Raspberry Pi. Could also ssh in.
 
 On a terminal on the raspberry pi, running the following will begin latching the latest published data from ROS and publish the joint positions onto the CAN network.
+> [!IMPORTANT] 
+> This is for ROS to CAN Passover on the RPi
 
 ```
 rosrun moa_odrv_ros can_odrive_passover.py 
