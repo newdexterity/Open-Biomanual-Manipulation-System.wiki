@@ -36,6 +36,7 @@ For the RPI, only the barebone is required. Running visual and perception packag
 ```
 sudo apt install ros-noetic-ros-base
 ```
+We just need the rostopic and ROS communication modules to enable ROS over multiple machines
 
 ## Setup System Environments
 
