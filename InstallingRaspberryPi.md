@@ -11,8 +11,8 @@ The ODrive v3.6 units are daisy chained to the CAN network via the MCP2515 Stand
 
 ## Setup Ubuntu for RPI
 
-To begin, install Ubuntu Desktop (22.04) or Ubuntu Server for arm64
-We used **Ubuntu 22.04.4 LTS Desktop** version
+To begin, install Ubuntu Desktop (20.04) or Ubuntu Server for arm64
+We used **Ubuntu 20.04.4 LTS Desktop** version
 
 > [!Note]
 > The server version can be used to configure a more lightweight and headless setup.
@@ -21,6 +21,17 @@ We used **Ubuntu 22.04.4 LTS Desktop** version
 
 Once Ubuntu has been installed, attach the hat.
 Alternative hat [Waveshare RS485 CAN HAT](https://www.waveshare.com/wiki/RS485_CAN_HAT)
+
+## Setup ROS
+
+Since we are using version 20.04, we will be installing **ROS Noetic**
+[ROS Installation](https://wiki.ros.org/noetic/Installation/Ubuntu)
+
+For the RPI, only the barebone is required. Running visual and perception packages can result in excess load to the RPI.
+
+```
+sudo apt install ros-base
+```
 
 ## Setup System Environments
 
@@ -36,27 +47,29 @@ source ~/catkin_ws/devel/setup.bash
 2. Edit the files `/boot/config.txt`, `syscfg.txt`, and `usercfg.txt` to enable SPI for Raspberry Pi boards
 Sample files are available at [Open-Biomanual-Manipulation-System/Software/](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main/Software)
 
-
-the line:
-> dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
-
 > [!IMPORTANT]
 > Update oscillator frequency according to your hat, same with the interrupt pin
 
+We need to set the following line:
+> dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
+This sets up the interface for can0
 
-### Reduce CANBUS queue length
-Once the can0 connection is setup via SPI, reboot and use the following to check the status of the connection:
+## Reduce CANBUS queue length
+Once the can0 connection is set via SPI, reboot and use the following to check the status of the connection:
+
 ```
 ip -det link show can0
 ip -details -statistics link show can0
 ```
-we need to reduce the tx queue length to make sure the most recent data is being broadcasted onto the CAN network from ROS
+
+We need to reduce the TX queue length to make sure the most recent data is being broadcasted onto the CAN network from ROS
 First, we need to shut down can0
+
 ```
 sudo ip link set can0 down
 ```
 
-Then we can edit the interface's properties
+Then, we can edit the interface's properties.
 
 ```
 sudo ip link set can0 up type can bitrate 1000000
@@ -64,15 +77,16 @@ sudo ip link set can0 txqueuelen 1000
 sudo ip link set can0 txqueuelen 1
 ```
 
-To make the change effective, restart the systemd-networkd
+To make the change effective, restart the **systemd-networkd**
 ```
 sudo systemctl enable systemd-networkd
 sudo systemctl start systemd-networkd
 sudo systemctl restart systemd-networkd
 ```
+
 Now running `ip -details -statistics link show can0`, we should see the `txqueuelen` reduced to 1
 
-#### txqueuelen overflow
+### txqueuelen overflow
 
 This can happen if txqueuelen is not 1 and system has been left on for a while...
 
@@ -88,8 +102,8 @@ canbusload can0@1000000
 python3 -m can.viewer -c "can0" -i "socketcan"
 candump can0 -xct z -n 10
 ```
-
-## RPI is now ready for relaying data to CANBUS
+> [!TIP]
+> RPI is now ready for relaying data to CANBUS
 
 
 # Setup tools for ODrive
