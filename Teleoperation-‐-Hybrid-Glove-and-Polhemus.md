@@ -55,13 +55,14 @@ roslaunch moa_servoing moa_right_track_pose.launch
 ```
 roslaunch polhemus_ros_driver start.launch
 ```
-### Start Captoglove
+### Start Captoglove Docker
+
 ```
 cd CaptoGloveDocker
 ./start melodic_11
 ```
 
-there should be the following text:
+There should be the following text:
 ```
 non-network local connections being added to access control list
 Using 'aroa' as username, with UID=1000 and GUID=1000
