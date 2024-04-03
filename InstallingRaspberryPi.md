@@ -94,7 +94,7 @@ Now running `ip -details -statistics link show can0`, we should see the `txqueue
 
 This can happen if txqueuelen is not 1 and system has been left on for a while...
 
-[![Watch the video](https://img.youtube.com/vi/m0iRE1hBpVw/0.jpg)](https://youtube.com/shorts/m0iRE1hBpVw)
+[![Watch the video](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/blob/main/images/readme/moah_shake.jpg)](https://youtube.com/shorts/m0iRE1hBpVw)
 
 ### Canbus debug code
 Here are some useful commands to monitor your CANBUS 
