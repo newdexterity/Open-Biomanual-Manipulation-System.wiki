@@ -12,6 +12,8 @@ The ODrive v3.6 units are daisy chained to the CAN network via the MCP2515 Stand
 ## Setup Ubuntu for RPI
 
 To begin, install Ubuntu Server (20.04) for arm64 (RPI)
+Use the imager to install Ubuntu 20.04 for RPi on a microSD card or use the native installer on the Raspberry Pi
+[Ubuntu for RPI download page](https://ubuntu.com/download/raspberry-pi)
 There isn't a specific desktop version for 20.04. Use the command to install the desktop GUI environment:
 
 ```
@@ -21,20 +23,18 @@ sudo apt-get install ubuntu-desktop
 > [!Note]
 > The server version can be used to configure a more lightweight and headless setup. Desktop addon files are approximately 3 Gb
 
-[Ubuntu for RPI download page](https://ubuntu.com/download/raspberry-pi)
-
 Once Ubuntu has been installed, attach the hat.
 Alternative hat [Waveshare RS485 CAN HAT](https://www.waveshare.com/wiki/RS485_CAN_HAT)
 
 ## Setup ROS
 
-Since we are using version 20.04, we will be installing **ROS Noetic**
+Since we are using version 20.04.5 LTS, we will be installing **ROS Noetic**
 [ROS Installation](https://wiki.ros.org/noetic/Installation/Ubuntu)
 
 For the RPI, only the barebone is required. Running visual and perception packages can result in excess load to the RPI.
 
 ```
-sudo apt install ros-base
+sudo apt install ros-noetic-ros-base
 ```
 
 ## Setup System Environments
