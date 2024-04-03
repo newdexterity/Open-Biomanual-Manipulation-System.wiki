@@ -26,6 +26,13 @@ sudo apt-get install ubuntu-desktop
 Once Ubuntu has been installed, attach the hat.
 Alternative hat [Waveshare RS485 CAN HAT](https://www.waveshare.com/wiki/RS485_CAN_HAT)
 
+> [!Note]
+> A good idea is to install **net-tools**
+
+```
+sudo apt install net-tools
+```
+
 ## Setup ROS
 
 Since we are using version 20.04.5 LTS, we will be installing **ROS Noetic**
@@ -36,7 +43,7 @@ For the RPI, only the barebone is required. Running visual and perception packag
 ```
 sudo apt install ros-noetic-ros-base
 ```
-We just need the rostopic and ROS communication modules to enable ROS over multiple machines
+We just need the rostopic and ROS communication modules to enable ROS over multiple machines.
 
 ## Setup System Environments
 
@@ -49,6 +56,9 @@ source /opt/ros/noetic/setup.bash
 source ~/catkin_ws/devel/setup.bash
 ```
 
+> [!IMPORTANT]
+> ROS_IP is the designated IP of the RPI, ROS_MASTER_URI is the main computer IP
+
 2. Edit the files `/boot/config.txt`, `syscfg.txt`, and `usercfg.txt` to enable SPI for Raspberry Pi boards
 Sample files are available at [Open-Biomanual-Manipulation-System/Software/](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main/Software)
 
@@ -59,7 +69,16 @@ We need to set the following line:
 > dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
 This sets up the interface for can0
 
-## Reduce CANBUS queue length
+## Install CAN Bus Passover Software
+
+Download and extract 
+
+catkin dependencies
+
+can_msgs
+socketcan_bridge
+
+### Reduce CANBUS queue length
 Once the can0 connection is set via SPI, reboot and use the following to check the status of the connection:
 
 ```
