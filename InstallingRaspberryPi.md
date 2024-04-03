@@ -11,11 +11,15 @@ The ODrive v3.6 units are daisy chained to the CAN network via the MCP2515 Stand
 
 ## Setup Ubuntu for RPI
 
-To begin, install Ubuntu Desktop (20.04) or Ubuntu Server for arm64
-We used **Ubuntu 20.04.4 LTS Desktop** version
+To begin, install Ubuntu Server (20.04) for arm64 (RPI)
+There isn't a specific desktop version for 20.04. Use the command to install the desktop GUI environment:
+
+```
+sudo apt-get install ubuntu-desktop
+```
 
 > [!Note]
-> The server version can be used to configure a more lightweight and headless setup.
+> The server version can be used to configure a more lightweight and headless setup. Desktop addon files are approximately 3 Gb
 
 [Ubuntu for RPI download page](https://ubuntu.com/download/raspberry-pi)
 
