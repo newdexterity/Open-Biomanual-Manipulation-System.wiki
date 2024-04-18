@@ -152,5 +152,8 @@ It's a good idea to install the official odrive_ros code for testing the ODrive:
 - [Odrive_ros repo by neomanic](https://github.com/neomanic/odrive_ros)
 
 # Common tools to install
-
+```
 sudo apt install git
+sudo apt install sublime-text
+sudo apt install terminator
+```
