@@ -60,7 +60,7 @@ source ~/catkin_ws/devel/setup.bash
 > ROS_IP is the designated IP of the RPI, ROS_MASTER_URI is the main computer IP
 
 2. Edit the files `/boot/config.txt`, `syscfg.txt`, and `usercfg.txt` to enable SPI for Raspberry Pi boards
-Sample files are available at [Open-Biomanual-Manipulation-System/Software/](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main/Software)
+Sample files are available at [Open-Biomanual-Manipulation-System/Software/pi_catkin_ws_src](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main/Software/pi_catkin_ws_src)
 
 > [!IMPORTANT]
 > Update oscillator frequency according to your hat, same with the interrupt pin
