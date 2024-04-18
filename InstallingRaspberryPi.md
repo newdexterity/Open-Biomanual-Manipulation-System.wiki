@@ -89,6 +89,15 @@ chmod +x bag2armhand.py
 > [!IMPORTANT]  
 > Make sure the Python scripts are executable using chmod +x can_odrive_passover.py
 
+### Install Python dependencies
+Install pip, python-can, and cantools
+```
+sudo apt install python3-pip
+pip install python-can
+pip install cantools
+
+```
+
 
 ### Reduce CANBUS queue length
 Once the can0 connection is set via SPI, reboot and use the following to check the status of the connection:
