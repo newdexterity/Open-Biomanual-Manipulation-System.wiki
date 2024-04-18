@@ -81,6 +81,15 @@ sudo apt install ros-noetic-can-msgs
 ```
 - run `catkin_make`
 
+```
+chmod +x can_odrive_passover.py
+chmod +x bag2armhand.py
+```
+
+> [!IMPORTANT]  
+> Make sure the Python scripts are executable using chmod +x can_odrive_passover.py
+
+
 ### Reduce CANBUS queue length
 Once the can0 connection is set via SPI, reboot and use the following to check the status of the connection:
 
