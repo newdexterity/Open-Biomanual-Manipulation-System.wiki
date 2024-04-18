@@ -134,11 +134,13 @@ candump can0 -xct z -n 10
 
 
 # Setup tools for ODrive
-copy content of catkin_ws/src into rpi
 
-WIP
+It's a good idea to install the official odrive_ros code for testing the ODrive:
 
-
+- [ODrive homepage](https://odriverobotics.com)
+- [ODrive getting started](https://docs.odriverobotics.com)
+- [ODrive main repo](https://github.com/madcowswe/ODrive)
+- [Odrive_ros repo by neomanic](https://github.com/neomanic/odrive_ros)
 
 # Common tools to install
 
