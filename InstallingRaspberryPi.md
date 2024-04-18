@@ -71,12 +71,15 @@ This sets up the interface for can0
 
 ## Install CAN Bus Passover Software
 
-Download and extract 
+- Download and extract the code from [pi_catkin_ws_src](https://github.com/newdexterity/Open-Biomanual-Manipulation-System/tree/main/Software/pi_catkin_ws_src) to your workspace `src` folder
 
-catkin dependencies
+- Some of the catkin_make dependencies you will need to install first:
 
-can_msgs
-socketcan_bridge
+```
+sudo apt install ros-noetic-diagnostic-updater
+sudo apt install ros-noetic-can-msgs
+```
+- run `catkin_make`
 
 ### Reduce CANBUS queue length
 Once the can0 connection is set via SPI, reboot and use the following to check the status of the connection:
