@@ -2,6 +2,8 @@
 
 WIP
 
+Compiling PDF for assembly
+
 # Robot chassis
 
 # Robot torso
